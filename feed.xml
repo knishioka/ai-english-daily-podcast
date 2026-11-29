@@ -23,6 +23,23 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 11/30</title>
+      <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
+
+📰 Stories covered:
+• Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i — In a November 27 Latent Space interview, G2i founder Gabe Greenberg describes how frontier labs buy training tasks and reinforcement learning environments from senior engineers. Engineers design the task, choose seed data and build a verifier to score the result. Tasks should sit just ahead of current model capability; overly difficult tasks can serve as evaluations. Labs can pay more for exclusivity or buy shared datasets at a discount. Small pilot orders can develop into larger engagements. G2i co-organized AI Engineer CODE and sponsored the episode, so this is a supplier perspective, not an independent market study.
+
+✨ Featured expressions: pricing lever, paying a premium, weighing (and alternatives in show notes)
+🔑 Key terms: verifier /ˈverɪfaɪər/, procurement /prəˈkjʊərmənt/, exclusivity /ˌekskluːˈsɪvəti/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-11-30</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-11-30/podcast.mp3" length="7906988" type="audio/mpeg"/>
+      <itunes:duration>08:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 11/29</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
