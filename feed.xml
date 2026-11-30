@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/01</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• Mistral News: Introducing Mistral Multimodal Embed — Mistral released Clipstral, a 1.24B-parameter Apache 2.0 open-weight model embedding images, video and multilingual text in a shared space. Native resolution and aspect ratio are supported. Vendor comparisons cover 14 open encoders and 37 benchmarks, not every model or every task.
+• Hugging Face Blog: Introducing Olmicro: Small, efficient hybrid models built in the open — Ai2 released five fully open base models from 275M to 2.7B parameters, training data and code, evaluation results and 1,707 intermediate checkpoints. All support up to 64K context. Architecture combines 80% recurrent Gated DeltaNet and 20% full attention layers. Estimated context memory for 2.7B at 65,536 tokens is 1.55 GiB versus 7.50 GiB for an equivalent all-attention model; this is context memory, not total serving memory.
+• Hugging Face Blog: Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion — IBM released Granite Docling V2 2B and 500M open Apache 2.0 document conversion models. They preserve layout and reading order in DocLang. Article reports comparisons across ten benchmarks and 18.49 pages per second on a single GPU for 500M; avoid hardware-independent throughput claims. Flash versions are delivered in Docling for IBM watsonx products.
+• Hugging Face Blog: AutoFA: Towards Targeted AI Improvement — NVIDIA introduced AutoFA, an open-source failure-analysis toolkit combining top-down taxonomy classification with bottom-up discovery of executable failure detectors. Judges cite traces, can abstain, and undergo a second review. Detectors measure coverage, precision and adherence. Suggested training interventions are hypotheses, not demonstrated universal model improvements.
+• GitHub Blog: More agents, fewer blind spots: Inside GitHub Copilot code review — GitHub rebuilt Copilot code review Lite and Balanced and launched Max using independent reviewers and aggregation. At $3 per pull request its ReviewBench comparison increased critical-bug coverage from 61.3% to 66.2% by mixing models, a 4.9 percentage point gain, not a guarantee. Voting reduces noise; agentic aggregation reconciles evidence at added latency and cost. Lite and Balanced typically finish in about four minutes; Max median about 12 minutes. Dynamic dispatch by pull-request area is future work.
+
+✨ Featured expressions: assuming uniform superiority, an accessible foundation, before allocating resources (and alternatives in show notes)
+🔑 Key terms: embedding space /ɪmˈbɛdɪŋ speɪs/, checkpoint /ˈtʃɛkpɔɪnt/, taxonomy /tækˈsɒnəmi/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-01</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-01/podcast.mp3" length="7689260" type="audio/mpeg"/>
+      <itunes:duration>08:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 11/30</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
