@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/02</title>
+      <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: OpenAI and AWS expand partnership at re:Invent — OpenAI expanded AWS partnership with eligible access to GPT-6 Cyber via Daybreak Red and GPT-6 Sol and Luna via Daybreak Blue. GPT-6.2 Cyber is coming soon, not yet available. Up to $25 million total AWS credits are offered to eligible essential-services customers, $50,000 per eligible customer, expiring March 31, 2027. Continuum integration is planned. Joint engineering supports customer deployments.
+• Google DeepMind Blog: Accurate scientific data curation and citation verification with Google Antigravity — Google DeepMind released Dataset Curator, Citation Checker and Paper Finder skills in Antigravity Scientific Literature plugin. Source-linked extraction and two-stage checks separate reference existence from claim support. Carbon achieved 0.65 F1 at about $1.05 per paper and Neon 0.63 at $0.38, excluding harness pricing. Humans review uncertain evidence.
+• Mistral News: Voxtral Transcribe 3: Under the hood. — Mistral published architecture and evaluation details for Voxtral Transcribe 3 and Realtime 3. Supports 53 languages including 22 official EU languages. Mini handles audio up to 60 minutes at $0.003 per minute. Both Small and Mini support context biasing for domain vocabulary. Diarization identifies who spoke when. Results are vendor evaluations, not universal accuracy guarantees.
+• Hugging Face Blog: Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments — Ai2 released DR Tulu 2, a 4B-parameter open deep research agent, and DR-Anything for local simulated search training. Authors report leading open agents on 9 of 10 benchmarks and 9.7 points average improvement over Tongyi DeepResearch with a page summarizer. Released weights, data and infrastructure; research claims do not guarantee performance on company documents.
+• Hugging Face Blog: Harness Engineering Through Configuration: What VAKRA Taught CUGA — IBM Research improved CUGA using GPT-OSS-120B without changing its model. Native function calling, configurable tool shortlisting and final-answer controls raised multihop success from 19% to 52.8% on VAKRA. Same-model reference scored 27.9% in final table; gains are benchmark-specific, single-run; attribution percentages are estimates, not ablations.
+
+✨ Featured expressions: Looking ahead, slated for future delivery, step in (and alternatives in show notes)
+🔑 Key terms: diarization /ˌdaɪəraɪˈzeɪʃən/, harness /ˈhɑːrnɪs/, multihop /ˈmʌltiˌhɑːp/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-02</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-02/podcast.mp3" length="8006444" type="audio/mpeg"/>
+      <itunes:duration>08:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/01</title>
       <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
 
