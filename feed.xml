@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/03</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• Mistral News: Content authenticity and detection tools for generative AI transparency — Mistral releases output marking and detection using independent watermarking and metadata layers. Vibe marking is always on, except OCR and speech transcription models. API and Studio marking is off by default and opt-in. Some outputs cannot be marked. Statistical detection can yield false positives and negatives. Private Cloud rollout is in progress.
+• Hugging Face Blog: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning — Ai2 releases MolmoWeb 2 visual web agents, weights, data and training code. Its 27B model improves Online-Mind2Web task success from 64.8% after SFT to 75.3% after RL, and perfectly solves 46.0% on Odysseys. Live-site evaluation and judges differ, so these are benchmark-specific results.
+• Vercel Blog: Vercel MCP can now run AI Gateway models — Vercel MCP adds tools for text generation, up to four images, typed decisions and extraction. Existing Vercel MCP sign-in authenticates calls; usage consumes team AI Gateway credits.
+• LangChain Labs: Fine-tuning an open model on our docs agent's traces — LangChain deployed fine-tuned GLM 5.3 Flash in Chat LangChain using production-trace tasks. On 128 held-out real user questions, score rises from 0.679 to 0.735; scores average eight attempts and penalize confidently wrong answers. Answer-only DPO gave the largest gain. Production cost is $12 per 1,000 questions versus $20 for Gemini 3.5 Flash Lite, but responses are about twice as slow.
+• Google Gemini API release notes: Gemini 4 Live and Gemini 4 Live Translate — December 2 release notes introduce Gemini 4 Live and Gemini 4 Live Translate. Live unifies fast dialogue and background reasoning. Minimal or omitted thinking_level offers over 3x faster time to first audio than Gemini 3.8 Live; higher thinking levels enable multi-step reasoning and asynchronous tools. Translate covers more than 70 languages, with initial wait roughly halved versus Gemini 3.5 Live Translate. Token pricing matches the respective predecessors. Voice replication is for Tier 3 projects.
+
+✨ Featured expressions: In other words, To put that in context, Put differently (and alternatives in show notes)
+🔑 Key terms: provenance /ˈprɑːvənəns/, false negatives /fɔːls ˈneɡətɪvz/, production traces /prəˈdʌkʃən ˈtreɪsɪz/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-03</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-03/podcast.mp3" length="8763308" type="audio/mpeg"/>
+      <itunes:duration>09:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/02</title>
       <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
 
