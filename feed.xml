@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/04</title>
+      <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
+
+📰 Stories covered:
+• google-ai: Introducing mid-conversation instructions in the Gemini API — Gemini API preview adds system_input steps to update instructions and function tools while retaining the prompt cache. Only function tools, not MCP server tools, are supported; backend authorization remains necessary.
+• mistral: Introducing Mistral Crash Dynamics. — Mistral announced Crashtral, an early preview physics foundation model predicting frontal vehicle deformation. Trained on 40,000 full-vehicle crash simulations across eight vehicles; open weights planned for January 2027. Physical validation remains necessary.
+• huggingface: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model — Ai2 released Molmo 3 4B and 8B with open weights, training data and code, combining geometry, grounding and spatial reasoning. Reported benchmark wins apply to specified tasks and evaluated models, not universal superiority.
+• vercel: AI SDK 7.1 — Vercel released AI SDK 7.1 with experimental mid-run steering, tool search, batch processing, stream recovery and durable workflow tracing. Steering applies at step boundaries and does not interrupt running tools.
+• langchain: Toward goal-oriented agent improvement with LangSmith Engine — LangChain launched Engine Goals to guide persistent trace investigations by business objectives and trace-level outcome metrics. Content Studio example connects generated content to actual publication, preserving unchanged video scenes during revisions.
+
+✨ Featured expressions: rests in, course-correct, overarching business objectives (and alternatives in show notes)
+🔑 Key terms: grounding /ˈɡraʊndɪŋ/, prompt cache /prɑːmpt kæʃ/, trace-level outcome metrics /treɪs ˈlevəl ˈaʊtkʌm ˈmetrɪks/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-04</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-04/podcast.mp3" length="8329004" type="audio/mpeg"/>
+      <itunes:duration>08:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/03</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
