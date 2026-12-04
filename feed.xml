@@ -23,6 +23,25 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/05</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• huggingface: Ash: a leading Physical AI model built for the edge — Multiverse Computing introduced Ash-Droid and Ash-Libero, compact versions of Physical Intelligence π0.5 using CompactifAI. Authors report about 60% fewer parameters, about half memory and 40–50% lower latency on tested hardware. Both fit an 8 GB Jetson Orin Nano Super where original failed under their full-precision stock setup. These are author-run benchmark results, not universal guarantees.
+• huggingface: Welcome Qwen 4: Cutting-edge intelligence on-device — Alibaba Qwen Team released Qwen4-35B-A3B. Hugging Face reports native text, image and video input, text output, a 1M-token context window and Apache-2.0 licensing. About 35B main parameters plus 20.5B per-layer embedding parameters, about 56B total, with about 3.8B active per token. Runtime and hardware requirements vary.
+• Google Gemini API changelog: Durable implicit caching for Gemini 4 models — December 4 release notes say Gemini 4 models can store evicted implicit cache prefixes in encrypted durable SSD storage for up to 12 hours to increase hit rates, at no extra storage fee. Projects with approved zero data retention exceptions remain on in-memory caching.
+
+✨ Featured expressions: tangible progress, an interdependent system, a favorable cost-performance balance (and alternatives in show notes)
+🔑 Key terms: latency /ˈleɪtənsi/, memory footprint /ˈmeməri ˈfʊtprɪnt/, cache hit rates /kæʃ hɪt reɪts/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-05</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-05/podcast.mp3" length="8267180" type="audio/mpeg"/>
+      <itunes:duration>08:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/04</title>
       <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
 
