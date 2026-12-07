@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/08</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• Hugging Face Blog: Harness Adapters for All, Now! — Hugging Face trained Inkling 2 Mini adapters for six harnesses. In Pi, 70.8% of 89 Terminal-Bench 2.1 tasks were solved in at least one of three attempts versus 56.2% for base, with a one-hour limit per attempt. With four hours the base reached similar pass rates, while the adapter used 38% fewer output tokens and 22% fewer tool calls. Experimental Qwen4 xhigh adapters must also be compared to unmodified models at lower effort.
+• Cursor Changelog: Multiplayer Agents Everywhere you Work — Cursor changelog describes Grok Build multiplayer Cloud Agents. Mention @Build across Slack, Teams, Linear, GitHub and Jira; teammates can steer running agents. Shared agents use team-owned service accounts, while steering users supply auth, attribution and billing. Personal secrets/files/skills do not load. Personal environments have exceptions.
+• GitHub Blog: Copilot Fusion: #1 among coding agents, at one-third the cost — GitHub says Copilot Fusion is generally available on all Copilot plans. Standard, High and Max effort levels select models, reasoning effort and Single, Cascade or Critique workflows per turn. GitHub reports Fusion Max ranks first on Artificial Analysis Coding Agent Index at about one-third cost per task of Claude Code with Opus 5.5 max. Cache stability matters; keep a root model by default. Benchmark figures are vendor-reported, not universal guarantees.
+• AWS ML Blog: Unify multi-service authentication for AI agents with AgentCore Gateway — AWS presents an AgentCore Gateway authentication pattern, not a new product launch. One MCP endpoint fronts user OAuth authorization-code, machine OAuth client-credentials and IAM role-based signing. AgentCore Identity stores and refreshes credentials. Backend resource servers, not the gateway, enforce OAuth scopes.
+• Vercel Blog: Stream a Vercel Sandbox desktop to your browser or chat client — Vercel Labs screen-relay streams Sandbox desktops to browsers and chat clients. Browser viewer starts with control; one viewer or agent controls input at a time. The MCP App chat integration supports simultaneous human input and agent interaction without handoff. Each chat thread has its own desktop. Stopping keeps files, closing deletes them. Anyone with the viewer link can control it, so keep it private.
+
+✨ Featured expressions: within fixed operational windows, preserving accountability, remains vital (and alternatives in show notes)
+🔑 Key terms: harness /ˈhɑːrnɪs/, attribution /ˌætrɪˈbjuːʃən/, authorization /ˌɔːθərəˈzeɪʃən/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-08</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-08/podcast.mp3" length="7511468" type="audio/mpeg"/>
+      <itunes:duration>07:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/07</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
