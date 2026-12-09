@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/10</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• LangChain: Introducing LangSmith Managed Agents — LangChain introduced LangSmith Managed Agents, combining the Deep Agents harness with LangSmith Agent Server for persistent agents. It includes memory, schedules, authentication, isolated sandboxes, durable threads, human interrupts, asynchronous subagents, audit logs, network egress controls and kill switches. Supports LangSmith Cloud, private-cloud and self-hosted deployment.
+• Hugging Face Blog: Agents That Wake Up: How CUGA Listens, Acts and Reports Back — IBM describes its open-source CUGA harness with scheduled, push and polling triggers, plus reporting across Slack, WhatsApp, Telegram, Discord and web. A deterministic events service validates, schedules and deduplicates events without calling a model; the agent decides what to say. Today each automation has one trigger and one agent turn; multi-trigger stateful workflows are future work. The GitHub watcher example is read-only and remains silent on unchanged checks.
+• AWS ML Blog: AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay — AWS describes AgentCore payments expanding into agentic commerce, announced at re:Invent last week, with Stripe, PayPal and Amazon Pay. The underlying payments service has been generally available since August. Buyers approve an exact cart; cart changes require reapproval. Signed approvals bind merchant, item count and total. Credentials stay in AgentCore identity and payment details in provider-hosted forms, outside the agent. Charging later within a preapproved amount is Stripe-only at launch.
+• Hugging Face Blog: Can Your Agent's Memory Find the Answer? Introducing recall-eval — David Corvoysier introduced recall-eval on the Hugging Face blog: 676 questions across six sets in English, Chinese and Portuguese, combining real coding-tool traces and text-chat controls. It measures found@8 and returned reply size. BM25 top-30 retrieval missed 19–33% of coding questions in these tests. Funes was tuned on this dataset, so results are not an independent universal ranking.
+• Vercel Blog: Vercel Board now supports MCP Events — Vercel Board now supports MCP Events subscriptions for boards, channels or threads instead of polling. Signed webhooks identify the post but contain no message text or attachments; a client reads the thread separately. Events remain limited to channels the connection can already read. Requires an MCP Events-compatible client and permissions to read the board and manage team webhooks.
+
+✨ Featured expressions: without building bespoke hosting infrastructure, cannot rely on, do not constitute (and alternatives in show notes)
+🔑 Key terms: deterministic //dɪˌtɜːrmɪˈnɪstɪk//, polling //ˈpoʊlɪŋ//, webhook //ˈwebhʊk//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-10</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-10/podcast.mp3" length="8492972" type="audio/mpeg"/>
+      <itunes:duration>08:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/09</title>
       <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
 
