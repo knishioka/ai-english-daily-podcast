@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/12</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: Introducing GPT‑6.3 Astra — OpenAI introduces GPT-6.3 Astra with native sound and motion understanding and persistent mode in Codex and Responses API. API token prices unchanged at $8 input, $0.40 cached input and $40 output per million. Terminal-Bench 4.1 score 67.3% at $4.40 per task is a vendor-reported result, not a universal quality guarantee. Persistent-mode internal evaluations allow up to 24 hours per problem.
+• OpenAI Blog + Changelog: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs — Mozilla reports 146 bugs, 17 high-severity, in about three weeks testing current Firefox code with GPT-6 Cyber. A deterministic reproducer gate and a second agent validate findings, including checking that code was not changed to create a crash. Browser engineers finalize patches and another engineer reviews them.
+• Hugging Face Blog: Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk? — Hugging Face publishes a practical equal-budget comparison of serial solo, independent vote and communicating teams. It discusses published HiddenBench results: fact forwarding 95.9%, full-information solo at equal budget 94.2%; these are cited study results, not the laptop tutorial’s own results. Same-information debate can fail to beat a token-matched vote.
+• AWS ML Blog: Introducing Claude Managed Agents for Amazon Bedrock (preview) — December 11 post explains the preview first announced December 1. AWS runs the agent loop and stores session state; tools run in a customer-controlled environment. Tool runner does not itself restrict commands. Session history and memory persist until deleted. Service has no separate charge, but models and AWS resources are billed. Preview is limited to select Regions.
+• Hugging Face Blog: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU — Tether AI Research releases TranscribePsy2-0.6B (627M parameters, 25 European languages) and TranscribePsy2-250M-EU-sub (254M parameters, eight languages). Open weights and GGUF builds run locally; GPU options include NeMo and TensorRT. Vendor reports 19% fewer English errors and 17% fewer multilingual errors for 0.6B compared with Parakeet-TDT-0.6B-v3 under the cited protocol.
+
+✨ Featured expressions: rather than relying solely on, justify its operational cost, Stated another way (and alternatives in show notes)
+🔑 Key terms: deterministic //dɪˌtɜːrmɪˈnɪstɪk//, latency //ˈleɪtənsi//, least-privilege //ˌliːst ˈprɪvəlɪdʒ//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-12</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-12/podcast.mp3" length="8092076" type="audio/mpeg"/>
+      <itunes:duration>08:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/11</title>
       <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
 
