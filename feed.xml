@@ -23,6 +23,23 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/14</title>
+      <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
+
+📰 Stories covered:
+• Sebastian Raschka: How US and Chinese LLMs Build on Each Other — In his December 12 analysis, Sebastian Raschka traces architectural ideas across US and Chinese labs. The publicly accessible introduction excludes training techniques and distinguishes solid arrows (explicit citation or documented use) from dotted lines (similar designs without an established direct connection). The public RoPE section traces rotary position embeddings from Jianlin Su and colleagues in the 2021 RoFormer paper to the original LLaMA paper, which explicitly credits RoFormer. GPT-NeoX-20B used RoPE in 2022 before LLaMA. The remaining article is subscriber-only; do not claim to have reviewed it.
+
+✨ Featured expressions: conflating, as a proxy for, gained verified traction (and alternatives in show notes)
+🔑 Key terms: provenance /ˈprɑːvənəns/, procurement /prəˈkjʊrmənt/, architectural lineage /ˌɑːrkɪˈtektʃərəl ˈlɪniɪdʒ/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-14</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-14/podcast.mp3" length="7516076" type="audio/mpeg"/>
+      <itunes:duration>07:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/13</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
