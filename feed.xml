@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/15</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: Meet Skydive — OpenAI rolls out Skydive in ChatGPT desktop for macOS: Pro outside EEA, UK and Switzerland; Business Premium globally. Windows is planned, not available. Voice or text directs live desktop actions. Vendor reports 17x Default and 26x Fastest response speed versus existing computer use with GPT-6.1 Terra; task completion about 2 versus 11 minutes on OSWorld 2.1, not a universal speedup. User mouse input takes priority. Screen images/video and microphone audio not retained; flagged text transcripts, summaries and action records may be retained.
+• Vercel Blog: Vercel Agent can now clean up Vercel Flags — Vercel Agent can open pull requests removing rolled-out Vercel Flags. CLI lists stale flags and checks cleanup readiness; dashboard cleanup is offered after a flag serves one production value for three days and passes checks. Never merges, deploys or changes the flag in Vercel. Public beta for Pro/Enterprise with GitHub repository and Vercel Agent; standard paid usage without free allowance.
+• Vercel Blog: DeepSeek V4.1 Flash 1214 now available on AI Gateway — Vercel adds DeepSeek V4.1 Flash 1214 to AI Gateway. Vercel reports parallel tool calls, improved computer use and faster long-horizon tasks with similar output length. Computer use still requires a harness, permissions and instructions. Zero Data Retention on this update is forthcoming as providers add it, not already universally available.
+• Modal Labs Blog: Windows Sandboxes: a window into the software that powers the world — Modal releases Windows Sandboxes in public beta for all users: licensed Windows Server 2025 microVMs, same Sandbox API as Linux. Each has separate kernel isolation and a headless desktop. Supports PowerShell, .NET, computer use, snapshots and existing Modal integrations. CPU billed on max(request, actual) per second with 1.5x regular CPU price for licensing; memory same as Linux, no memory bursting.
+• LangChain Blog: How we rebuilt LangSmith Chat into a persistent agent — LangChain unifies LangSmith Chat with Engine for persistent goals, ongoing analysis and Slack collaboration. Evaluation suite has 61 real-usage-oriented tasks, pinned backend snapshots, outcome and trajectory checks; checks tested on right and plausible wrong answers. Conversations have credential-free limited-network sandboxes. MCP tools loaded through search. Slack turns run as requester, with per-person agent conversations beneath shared thread; visible Slack replies remain visible to channel members. Scheduled jobs use requester permissions and remove themselves if access is lost.
+
+✨ Featured expressions: decouple, retain governance over, before routing (and alternatives in show notes)
+🔑 Key terms: technical debt /ˈtɛknɪkəl dɛt/, harness /ˈhɑːrnɪs/, headless /ˈhɛdləs/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-15</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-15/podcast.mp3" length="7598636" type="audio/mpeg"/>
+      <itunes:duration>07:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/14</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
