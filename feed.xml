@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/16</title>
+      <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
+
+📰 Stories covered:
+• Hugging Face Blog: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs — NVIDIA released Kumo-Labs Tabular Language Prediction, combining a tabular encoder with Nemotron 3 Nano. Trained only on synthetic data; openly available under OpenMDW-1.1 for commercial use. Classification only, trained for up to 10 classes; needs table and column descriptions. Reported benchmark gains are not universal guarantees.
+• Hugging Face Blog: Introducing Diffusers.js: local image, video and music generation in your browser — Hugging Face released Diffusers.js for local browser image, short-video and music generation with custom WebGPU kernels. Eight model families supported; weights load from the Hub without conversion. No inference server or API key required; prompts and generations remain on device in the described local workflow. Hardware and model downloads still matter.
+• OpenAI Blog + Changelog: How Meesho lets AI clear low-risk pull requests — Meesho built mReview using GPT-6.1 Sol and the Codex SDK. Specialized agents raise findings; an independent verifier demands code evidence and another stage deduplicates and prioritizes. Only blockers and warnings reach pull requests. Automatic approval requires low risk and all comments resolved; uncertainty raises risk. One test used identical prices and could not detect item-order swaps, then was corrected. Approval is not a claim of automatic merging.
+• AWS ML Blog: Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring — AWS expanded AgentCore Policy Authoring to use Bedrock Guardrails for supported model inference inputs and outputs and tool outputs. Natural language policies translate into reviewable Dogwood policies enforced at runtime. redactInput and redactOutput mask supported sensitive information; suppressOutput buffers and withholds a complete response; interruptOutput stops streaming but cannot retract content already delivered. Withholding a tool response does not undo its action. Authorization must precede side effects.
+• Google DeepMind Blog: Lyria 4: Evolving music generation into co-production — Google introduced Lyria 4 with structured song planning, audio references and section or stem editing. Rolling out across Flow Music, Gemini API, AI Studio and Gemini app for eligible Ultra subscribers; business API is private preview. Product feature availability differs. Gemini API changelog says paid-tier GA at $0.10 per request including edits, instrumental references, 48 kHz stereo songs roughly 45 seconds to five minutes. Lyria RealTime shut down December 15 with no automatic rerouting or drop-in real-time replacement. Do not imply all reference types work on the API.
+
+✨ Featured expressions: bog down in, equates to, cannot substitute for (and alternatives in show notes)
+🔑 Key terms: tabular encoder /ˈtæbjələr ɪnˈkoʊdər/, synthetic data /sɪnˈθetɪk ˈdeɪtə/, authorization /ˌɔːθərəˈzeɪʃən/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-16</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-16/podcast.mp3" length="7515308" type="audio/mpeg"/>
+      <itunes:duration>07:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/15</title>
       <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
 
