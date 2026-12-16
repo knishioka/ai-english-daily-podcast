@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/17</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• Google DeepMind Blog: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 — Google introduced Gemini Live 1 and Gemini Live Duplex 1 on December 16. Live 1 serves production multilingual dialogue; Duplex 1 sees, listens and speaks simultaneously and is primarily optimized for English. Both can be tried in AI Studio and built with through the Live Interactions API. Live 1 powers the mobile Gemini Live rollout.
+• Google DeepMind Blog: Advancing frontier cyber defense with Gemini Titanium — Google introduced Gemini Titanium, available to approved partners through the new Fairwind Beacon tier with additional vetting and strong controls. Google reports 140 previously unknown Chromium vulnerabilities in testing. The Chrome pipeline landed over 2,000 fixes in 2026; this is not a Titanium-only count.
+• Anthropic: Advancing the Model Hardware Standard with Arm — Anthropic, Arm and HHMI Janelia are expanding the Model Hardware Standard to networked fleets and constrained devices. It remains in research preview; partners are preparing to make the standard open source. Universal Robots has used it with robot-specific safety limits; AWS is adding support to Strands Agents.
+• Vercel Blog: HarnessAgent v2 adds durable execution — Vercel announced HarnessAgent v2 with native durable execution. A stable id and durable World backend are required; without world runs remain non-durable. Shared backends support session control across processes. Update harness and adapter together; v1 adapter sessions are incompatible with v2.
+• Hugging Face Blog: tokenizers v1.0.0: Faster. Correct. Everywhere. — Hugging Face released tokenizers 1.0.0, reporting up to 50 times faster encoding than 0.23 and identical token ids in 99.99 percent of encodes in its parity survey. Includes WebAssembly bindings. Training API and some features are still missing; transformers still uses 0.23.
+
+✨ Featured expressions: off-the-shelf, provisioning, paired upgrades (and alternatives in show notes)
+🔑 Key terms: durable execution /ˈdʊrəbəl ˌeksɪˈkjuːʃən/, resource-constrained /rɪˈsɔːrs kənˈstreɪnd/, tokenization /ˌtoʊkənəˈzeɪʃən/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-17</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-17/podcast.mp3" length="8595500" type="audio/mpeg"/>
+      <itunes:duration>08:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/16</title>
       <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
 
