@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/18</title>
+      <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
+
+📰 Stories covered:
+• Mistral News: Mistral 5. Nano and Flash — Mistral previews Nano and Flash, developed with NVIDIA. Nano has 95B total and 7B active parameters; Flash has 422B total and 24B active. Nano can run on one NVIDIA Hopper GPU. Weights use Mistral Ecosystem Open-Weight 5, a modified MIT license with commercial conditions.
+• Anthropic: Introducing Claude Conjectures — Anthropic releases Claude Conjectures, an open catalog of several hundred curated biological conjectures from tens of thousands of candidate discoveries, and offers up to $100 million in research grants. Human scientists refined the candidates. Four have preliminary supporting lab evidence, not blanket experimental confirmation.
+• LangChain: raven-1: a model for evaluating agent trajectories — LangChain releases raven-1 to evaluate multi-million-token agent trajectories with evidence spans and multiple questions per pass. Free in LangSmith until December 31, 2026; also available on OpenRouter using System One API. Internal benchmark reports 90% of Opus 5.5 accuracy at 450x lower cost. Deployed exclusively in US.
+• Google AI Blog: Introducing EmbeddingGemma for Biomedicine — Google releases EmbeddingGemma for Biomedicine, mapping medical images, clinical text and single-cell profiles into a shared embedding space. Text encoder 270M parameters; text plus images 440M; unified checkpoint 740M retains audio encoder for compatibility. Supports local and offline retrieval. Demonstrations are illustrative, not approved products.
+• Vercel Blog: Agent Plugins 1.1 brings portable hooks to agents — Agent Plugins 1.1 adds portable hooks packaged with skills and MCP server configurations. Hooks run at defined workflow points; portable tool profiles normalize operations across compatible clients. Launch support includes ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro. Google DeepMind joins steering committee.
+
+✨ Featured expressions: prior to, at massive scale, paired with (and alternatives in show notes)
+🔑 Key terms: inference /ˈɪnfərəns/, conjectures /kənˈdʒektʃərz/, evidence spans /ˈevɪdəns spænz/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-18</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-18/podcast.mp3" length="7575596" type="audio/mpeg"/>
+      <itunes:duration>07:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/17</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
