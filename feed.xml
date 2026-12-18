@@ -23,6 +23,26 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/19</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: Staying in the loop: Measuring human oversight of agent-mediated AI research — OpenAI reports an internal study of agent-mediated research. Among attempted comprehension questions on decisions rated most important, researchers answered 51 percent correctly, versus a 33 percent random baseline. Ninety-four researchers answered 540 questions overall. These retrospective observations do not establish that agents cause loss of understanding.
+• OpenAI Blog + Changelog: Introducing GPT-Live-1.2 with full-duplex video — OpenAI introduces GPT-Live-1.2 with simultaneous listening, speaking and live video. Available in the API; mobile live video and screen sharing for ChatGPT Plus, Pro, Business and Enterprise. Quip serves Free and Go. Ten new API voices differ from fifteen new ChatGPT voices. Video can still miss movements or misread text.
+• AWS ML Blog: Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore — AWS describes preview AgentCore Observability cost attribution across agents, sessions, traces and execution steps. Estimates use public pricing, exclude private discounts, and are not for invoice reconciliation. Tracing and CloudWatch Transaction Search must be enabled; cost metrics are off by default. Unpriced usage appears unavailable, not zero.
+• Google Gemini API changelog: Gemini Helium generally available — Google releases Gemini Helium on free and paid tiers through Interactions API and generateContent. It succeeds gemini-4-hydrogen, with a unified 1M-token context and a 64K-token per-request default. Five thinking levels; automatic video processing routes short and long clips differently. PDF extraction defaults to page images only; text extraction must be requested and incurs text-token billing.
+
+✨ Featured expressions: hinges on, must not be conflated with, shift optimization efforts toward (and alternatives in show notes)
+🔑 Key terms: retrospective //ˌretrəˈspektɪv//, telemetry //təˈlemətri//, invoice reconciliation //ˈɪnvɔɪs ˌrekənsɪliˈeɪʃən//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-19</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-19/podcast.mp3" length="7155116" type="audio/mpeg"/>
+      <itunes:duration>07:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/18</title>
       <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
 
