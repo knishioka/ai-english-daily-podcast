@@ -23,6 +23,25 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/20</title>
+      <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
+
+📰 Stories covered:
+• AWS ML Blog: Set numeric targets in Amazon SageMaker AI inference recommendations — SageMaker AI inference recommendations now accepts one numeric performance target per job: latency ceiling, throughput floor or cost ceiling. Results report MET or NOT_MET and estimated cost; passing configurations rank by cost, otherwise closest options appear. Up to three instance types are accepted. Latency supports p50 or p90. Measurements with more than 1 percent failed requests cannot be MET. Benchmarks use real charged instances; no additional feature charge. An illustrative 8.5 second p90 target is not a universal performance guarantee.
+• Vercel Blog: Run Android in Vercel Sandbox — Android 16 runs natively on arm64 sandboxes in iad1 using a Vercel Labs public image, without an emulator. screen-relay streams the screen; adb can install apps, simulate gestures and take screenshots. Apps and files persist across restart and stop/resume; reset explicitly to erase. Viewer links contain access tokens granting view and control.
+• LangChain Blog: Patterns for building persistent agents — LangChain describes composable persistent-agent patterns using LangSmith Managed Agents: watch mode, goals, scheduled skills, heartbeats, dreaming and asynchronous subagents. Watch mode triggers each Slack message but instructions can require quiet output. Goals have completion criteria stored in user memory; one heartbeat advances goals rather than one polling schedule per goal. Shared-channel and DM schedules have different ownership; DM schedules run as the requester. Waking hourly does not justify messaging hourly.
+
+✨ Featured expressions: in a vacuum, delineate between, skew validation results (and alternatives in show notes)
+🔑 Key terms: latency //ˈleɪtənsi//, residual artifacts //rɪˈzɪdʒuəl ˈɑːrtɪfækts//, completion criteria //kəmˈpliːʃən kraɪˈtɪriə//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-20</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-20/podcast.mp3" length="9140780" type="audio/mpeg"/>
+      <itunes:duration>09:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/19</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
