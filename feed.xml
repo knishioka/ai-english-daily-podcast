@@ -23,6 +23,24 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/21</title>
+      <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
+
+📰 Stories covered:
+• Hugging Face Blog: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level — Hugging Face releases Qwen4-35B-A3B-pi-adapted, one harness adapter trained for low, high and xhigh reasoning levels in the Pi coding agent, plus a training recipe and merged GGUF for local llama.cpp use. Harness adapters are small trainable weights used within a prompts-and-tools environment while base weights remain frozen. On SWE-bench Pro Hard, high effort adapter uses 21% fewer output tokens per solved attempt than base at low; at high both achieve 69.3% avg@3. Token-count chart uses a different task subset, solved by all displayed models. Training at one effort did not reliably transfer to other efforts. These are task-specific benchmark findings, not universal savings.
+• Vercel Blog: Muse Glimmer 1.5 now available on AI Gateway — Vercel adds Meta Muse Glimmer 1.5 to AI Gateway as meta/muse-glimmer-1.5. A 30B dense open-weight model improves coding and multi-step agentic tasks over Glimmer 1.0 with shorter reasoning traces and fewer tool calls according to Vercel. Context grows from 131K to 1M tokens; native video joins text and image inputs. Tool calling, structured outputs and prompt caching are supported; model always reasons.
+
+✨ Featured expressions: To resolve this friction, It is critical to, To accommodate (and alternatives in show notes)
+🔑 Key terms: harness adapters /ˈhɑːrnɪs əˈdæptərz/, prompt caching /prɑːmpt ˈkæʃɪŋ/, context window /ˈkɑːntekst ˈwɪndoʊ/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-21</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-21/podcast.mp3" length="7626668" type="audio/mpeg"/>
+      <itunes:duration>07:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/20</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
