@@ -23,6 +23,26 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/22</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: Introducing OpenAI Voyager — OpenAI introduces Voyager, a partnership program for companies and researchers. GPT-Ada is its first model, initially available through this program rather than a general public launch. OpenAI reports software optimization and engineering demonstrations.
+• Hugging Face Blog: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters — Liquid AI releases LFM3-DFlash2 draft models for 4-bit LFM3 targets. Speculative decoding uses small draft models and target verification to accelerate generation while preserving the target output distribution. Reported text speeds: 1353 tokens per second on M5 Max (3.4x), 178 on Galaxy S26 Ultra (4.5x), using their engine and settings.
+• Modal Labs Blog: Modal-Bench: measuring coding agent performance on production cloud workloads — Modal introduces Modal-Bench: 16 production-style Modal tasks, 30 coding agents, grading live deployed services for latency, throughput, recovery and cost. Most agents attempted each task five times; two older agents twice. Tasks and verifiers are open; reference solutions and transcripts remain private.
+• Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 — Anthropic launches Claude Opus 5.6 and Sonnet 5.6, improving coding, analysis and spatial work. Per-token prices match their respective predecessors. Sonnet 5.6 becomes the free plan default. At default settings in Claude Code Sonnet can cost around 10% more per task through more thorough tool use; Low effort reduces cost.
+
+✨ Featured expressions: In tandem with, To put that in context, remain heavily dependent on (and alternatives in show notes)
+🔑 Key terms: speculative decoding //ˈspekjələtɪv diːˈkoʊdɪŋ//, latency //ˈleɪtənsi//, throughput //ˈθruːpʊt//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-22</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-22/podcast.mp3" length="7160492" type="audio/mpeg"/>
+      <itunes:duration>07:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/21</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
