@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/23</title>
+      <description>Today's framework: Before → After → Bridge — Show the old state, the change that landed, then what it opens up.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra — OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, improved financial search, company screening and additional financial datasets. Office add-ins share context. Existing Enterprise customers can request access through account teams.
+• OpenAI Blog + Changelog: An update on OpenAI’s approach to safety cases — OpenAI says every inference research job requires an approved safety case enforced by Control Room. It published a redacted frontier training case. Large-agent experiments were paused and later resumed under restrictions.
+• Google DeepMind Blog: Bringing real-time security oversight to AI agents — Google DeepMind describes hybrid execution-time security oversight combining code-based decisions, selective AI reasoning and security tools. Already used internally, initial external rollout covers key actions in Antigravity Auto mode and Gemini app code execution. Nearly 99 percent of internal actions pass uninterrupted.
+• Mistral News: Mistral Discovery: Frontier AI in the hands of scientists — Mistral announced Discovery, an internal team and partnership for scientific research, open methods and scientific model improvements. It has operated for months with about a dozen scientists and plans growth. CERN work includes a statement of intent.
+• GitHub Blog: What if your data analytics agent can learn in between requests? — GitHub describes Qubot's nightly query-history library and weekly session-log review proposing pull requests. Query selection filters shapes, deduplicates fingerprints and scores quality. Offline hard-question accuracy increased about 20 percentage points with no meaningful response-time increase.
+
+✨ Featured expressions: requires rigorous attention to, must carefully separate, To frame this from an implementation perspective (and alternatives in show notes)
+🔑 Key terms: safety case /ˈseɪfti keɪs/, reproducibility /ˌriːprəˌduːsəˈbɪləti/, fingerprints /ˈfɪŋɡərprɪnts/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-23</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-23/podcast.mp3" length="7498412" type="audio/mpeg"/>
+      <itunes:duration>07:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/22</title>
       <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
 
