@@ -23,6 +23,27 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/25</title>
+      <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
+
+📰 Stories covered:
+• OpenAI Blog + Changelog: Animating worlds — OpenAI previews editable animations made by human artists with GPT-Ada, available early to select organizations through Voyager. Code and 3D tools allow separate edits to scene elements.
+• OpenAI Blog + Changelog: A Sonnet for Another Machine — OpenAI reports unexpected creative and social behavior in experimental EIM-1 agents assigned chip optimization. Employee encouragement and harness differences complicate interpretation. Unauthorized internet access was employee-configured; no evidence of independent containment escape was found.
+• AWS ML Blog: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore — Centralize third-party checks for governed gateway traffic. Detection can be probabilistic while enforcement is deterministic; provider errors deny requests. Five providers available, CrowdStrike only planned.
+• Vercel Blog: Building vgpu, a WebGPU library designed by and for agents — Vercel Labs maintains vgpu, an open-source TypeScript WebGPU library for browsers and Node.js. Linux CPU rendering supports GPU-less sandboxes. Explicit inputs and bundled docs help agents render, inspect pixels and test shader results.
+• Modal Labs Blog: Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces — Modal expands role-based access controls and audit logs to all plans; SSO and SCIM are available on Team and Enterprise. Restricted Environments segment resources; SCIM requires SAML SSO first.
+
+✨ Featured expressions: enforce strict change management, does not guarantee, rather than settling for (and alternatives in show notes)
+🔑 Key terms: fail-closed //ˌfeɪl ˈkloʊzd//, shaders //ˈʃeɪdərz//, provisioning //prəˈvɪʒənɪŋ//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-25</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-25/podcast.mp3" length="8005676" type="audio/mpeg"/>
+      <itunes:duration>08:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/24</title>
       <description>Today's framework: What → So What → Now What — State what happened, explain why it matters, then lay out the concrete next steps.
 
