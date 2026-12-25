@@ -23,6 +23,23 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/26</title>
+      <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
+
+📰 Stories covered:
+• vercel: Vercel Drives are now accessible without a Sandbox — Vercel Drives can now read and write files without starting a sandbox through REST API, JavaScript and Python SDKs, and CLI. JavaScript drive.fs requires flushing pending changes; Python async context flushes on exit. Linux FUSE 3 can mount a named snapshot read-only.
+
+✨ Featured expressions: centers on, separation of concerns, Put differently (and alternatives in show notes)
+🔑 Key terms: sandbox //ˈsændbɒks//, snapshot //ˈsnæpʃɒt//, flush //flʌʃ//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-26</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-26/podcast.mp3" length="7404716" type="audio/mpeg"/>
+      <itunes:duration>07:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/25</title>
       <description>Today's framework: Situation → Complication → Resolution — Set the context, surface the tension, then explain the response.
 
