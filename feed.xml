@@ -23,6 +23,25 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/27</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• Vercel Blog: Kimi K3.2 Flash now available on AI Gateway — Vercel adds Moonshot AI Kimi K3.2 Flash to AI Gateway, with a 1M-token context window. Vercel reports token prices more than 85 percent below K3.1 Pro; Moonshot still recommends Pro for the hardest tasks.
+• Vercel Blog: Nitro v3 on Vercel — Nitro v3 is stable and running Vercel Workflow Server at about 500 million requests daily. Vercel reports median workflow-event latency falling from roughly 150 to 70 milliseconds and REST function p99 improving 13 percent. Route-specific configuration and queue integration are supported; scheduled tasks remain experimental.
+• Vercel Blog: Monitor delivery health for Vercel Drains — Vercel Drains now shows healthy, degraded or failing status based on the last 24 hours, with delivery charts up to seven days. CLI queries expose delivery attempts, final outcomes after retries and duration. Available to Pro and Enterprise without Observability Plus.
+
+✨ Featured expressions: against realistic, representative workloads, cannot be treated as a universal outcome, prone to verification blind spots (and alternatives in show notes)
+🔑 Key terms: context window /ˈkɑːntekst ˈwɪndoʊ/, latency /ˈleɪtənsi/, telemetry /təˈlemətri/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-27</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-27/podcast.mp3" length="8211116" type="audio/mpeg"/>
+      <itunes:duration>08:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/26</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
