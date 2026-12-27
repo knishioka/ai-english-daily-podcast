@@ -23,6 +23,23 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/28</title>
+      <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
+
+📰 Stories covered:
+• Vercel Blog: Auto Routing is now available on AI Gateway — Vercel released Auto Routing in public beta on AI Gateway. vercel/decision rates request difficulty across Light, Standard, Advanced and Frontier tiers; vercel/auto selects eligible models by capability then cache-adjusted estimated cost. Warm sessions and tool-result turns stay on the same model and provider unless extra capability justifies switching. Routing decisions appear in metadata and logs. Works with AI SDK 6 or later and OpenAI and Anthropic compatible APIs. Bring Your Own Key is not supported. No routing surcharge, but served-model tokens and decision calls are billed.
+
+✨ Featured expressions: business rationale, Stated another way, To view this from another angle (and alternatives in show notes)
+🔑 Key terms: public beta //ˈpʌblɪk ˈbeɪtə//, routing surcharge //ˈruːtɪŋ ˈsɜːrtʃɑːrdʒ//, session stickiness //ˈseʃən ˈstɪkinəs//
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-28</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-28/podcast.mp3" length="7412396" type="audio/mpeg"/>
+      <itunes:duration>07:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/27</title>
       <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
 
