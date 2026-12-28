@@ -23,6 +23,25 @@
     <atom:link href="https://knishioka.github.io/ai-english-daily-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- EPISODES_START -->
     <item>
+      <title>AI English Daily — 12/29</title>
+      <description>Today's framework: Problem → Solution → Impact — Name the problem, present the solution, then spell out the impact.
+
+📰 Stories covered:
+• AWS ML Blog: How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore — WEX built a shared identity-aware gateway using Amazon Bedrock AgentCore. It separates inbound caller identity from downstream credentials. Cedar policies currently run in log-only mode; enforcement is being enabled one service domain at a time. Actions in delegated systems are attributed to individual users.
+• AWS ML Blog: Introducing Amazon Bedrock Managed Agents for OpenAI (preview) — AWS introduces Amazon Bedrock Managed Agents for OpenAI in preview. It runs the Codex harness with durable sessions. Inference and session state stay on Bedrock; tool execution stays on compute the customer controls. An execution environment is optional for remote-tool-only workflows. The invoice example can hold or clear a payment hold but cannot pay; a person decides.
+• AWS ML Blog: Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock — AWS recommends treating model versions as lifecycle-managed infrastructure. Bedrock model states are Active, Legacy and End-of-Life, with dates differing by Region. For models launched on or after September 7, 2026, Legacy notice is six months or 45 days depending on model. Keep a model-by-Region inventory, configurable model identifiers, evaluation harness and prequalified alternative.
+
+✨ Featured expressions: To address these architectural bottlenecks, To frame this clearly, Before switching production traffic (and alternatives in show notes)
+🔑 Key terms: attribution /ˌætrɪˈbjuːʃən/, durable sessions /ˈdʊrəbəl ˈsɛʃənz/, evaluation harness /ɪˌvæljuˈeɪʃən ˈhɑːrnɪs/
+
+🎓 Practice tip: try 0.7x-0.9x playback for shadowing.</description>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">ai-english-daily-2026-12-29</guid>
+      <enclosure url="https://github.com/knishioka/ai-english-daily-podcast/releases/download/2026-12-29/podcast.mp3" length="7627436" type="audio/mpeg"/>
+      <itunes:duration>07:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AI English Daily — 12/28</title>
       <description>Today's framework: Point → Reason → Example → Point — State the point, explain its reason, ground it in an example, then restate the takeaway.
 
